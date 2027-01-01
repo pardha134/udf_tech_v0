@@ -1,0 +1,519 @@
+/* =========================================================
+   UDF TECH SERVICES - RESPONSIVE LAYOUT
+   Desktop / Laptop / Tablet / Mobile
+   Loaded after each page's existing stylesheets.
+========================================================= */
+
+:root {
+    --udf-header-height: 84px;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img,
+video,
+iframe,
+svg {
+    max-width: 100%;
+}
+
+img,
+video {
+    height: auto;
+}
+
+.container {
+    width: min(1160px, calc(100% - 48px));
+    margin-inline: auto;
+}
+
+/* Header and navigation */
+.site-header {
+    width: 100%;
+    min-width: 0;
+    padding-inline: max(24px, calc((100vw - 1160px) / 2));
+    gap: 18px;
+}
+
+.brand {
+    flex: 0 1 auto;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+.brand img {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    object-fit: contain;
+}
+
+.nav {
+    min-width: 0;
+    gap: clamp(12px, 1.8vw, 25px);
+}
+
+.nav a {
+    white-space: nowrap;
+}
+
+/* General content sizing */
+main,
+section,
+footer {
+    min-width: 0;
+}
+
+h1 {
+    overflow-wrap: break-word;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+.card-grid,
+.industry-grid,
+.industry-detail-grid,
+.portfolio-grid,
+.service-list,
+.contact-layout,
+.split {
+    min-width: 0;
+}
+
+.card-grid img,
+.industry-card img,
+.portfolio-grid img {
+    display: block;
+    max-width: 100%;
+}
+
+/* Homepage image hero */
+.home-hero-section {
+    width: 100%;
+    min-height: clamp(540px, calc(100svh - var(--udf-header-height)), 780px);
+    height: auto;
+    aspect-ratio: auto;
+    position: relative;
+    overflow: hidden;
+    background: #04172f;
+}
+
+.home-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.home-hero-image img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.home-hero-content {
+    position: absolute;
+    top: 50%;
+    left: clamp(28px, 7vw, 100px);
+    right: auto;
+    transform: translateY(-50%);
+    width: min(500px, 42%);
+    max-width: 500px;
+    z-index: 2;
+}
+
+.home-hero-content h1 {
+    font-size: clamp(32px, 3.5vw, 49px);
+    line-height: 1.14;
+}
+
+.home-hero-content p {
+    font-size: clamp(14px, 1.15vw, 16px);
+    line-height: 1.7;
+}
+
+/* Homepage video sections */
+.home-video-section {
+    width: 100%;
+    min-height: clamp(520px, calc(100svh - var(--udf-header-height)), 760px);
+    height: auto;
+}
+
+.home-video-section > video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-video-content {
+    width: min(1180px, calc(100% - 64px));
+}
+
+.home-video-content h2 {
+    font-size: clamp(34px, 5vw, 64px);
+}
+
+/* Industries hero and content */
+.industry-hero {
+    min-height: clamp(560px, calc(100svh - var(--udf-header-height)), 760px);
+}
+
+.industry-hero-content {
+    width: min(100%, 1000px);
+}
+
+.industry-hero h1 {
+    font-size: clamp(36px, 5vw, 64px);
+}
+
+.industry-hero-content > p {
+    font-size: clamp(15px, 1.4vw, 18px);
+}
+
+.industry-card,
+.technology-item,
+.workflow-item,
+.why-udf-card {
+    min-width: 0;
+}
+
+.industry-card img,
+.industry-image img {
+    max-width: 100%;
+}
+
+/* Contact form and fields */
+.contact-form,
+.contact-layout > * {
+    min-width: 0;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Tablet and smaller laptops */
+@media (max-width: 1024px) {
+    :root {
+        --udf-header-height: 78px;
+    }
+
+    .site-header {
+        height: 78px;
+        padding-inline: 22px;
+    }
+
+    .nav {
+        gap: 12px;
+    }
+
+    .nav a {
+        font-size: 12px;
+    }
+
+    .nav .nav-cta {
+        padding: 11px 13px;
+    }
+
+    .home-hero-content {
+        width: min(470px, 48%);
+    }
+
+    .industry-hero-content {
+        padding-inline: 6%;
+    }
+
+    .container {
+        width: calc(100% - 44px);
+    }
+}
+
+/* Tablet navigation: use the existing menu toggle */
+@media (max-width: 900px) {
+    .site-header {
+        height: 76px;
+        padding-inline: 22px;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex: 0 0 auto;
+        cursor: pointer;
+        padding: 8px;
+        line-height: 1;
+        z-index: 22;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 14px 22px 22px;
+        background: #ffffff;
+        box-shadow: 0 14px 24px rgba(5, 28, 48, .12);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        z-index: 21;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav a {
+        display: block;
+        padding: 11px 8px;
+        font-size: 14px;
+        white-space: normal;
+    }
+
+    .nav .nav-cta {
+        text-align: center;
+        margin-top: 6px;
+    }
+
+    .home-hero-section {
+        min-height: 590px;
+    }
+
+    .home-hero-content {
+        width: min(460px, 56%);
+        left: 5%;
+    }
+
+    .home-hero-content h1 {
+        font-size: clamp(32px, 4.5vw, 44px);
+    }
+
+    .home-video-content {
+        width: calc(100% - 56px);
+    }
+
+    .industry-hero {
+        min-height: 620px;
+    }
+}
+
+/* Phones */
+@media (max-width: 700px) {
+    :root {
+        --udf-header-height: 72px;
+    }
+
+    .site-header {
+        height: 72px;
+        padding-inline: 15px;
+    }
+
+    .brand {
+        gap: 8px;
+        font-size: 15px;
+    }
+
+    .brand img {
+        width: 42px;
+        height: 42px;
+        flex-basis: 42px;
+    }
+
+    .brand b {
+        font-size: 8px;
+    }
+
+    .nav {
+        top: 100%;
+        padding-inline: 16px;
+    }
+
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    .home-hero-section {
+        min-height: 590px;
+        height: auto;
+    }
+
+    .home-hero-image img {
+        object-position: 62% center;
+    }
+
+    .home-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(4, 19, 39, .91) 0%,
+            rgba(4, 25, 46, .72) 58%,
+            rgba(4, 25, 46, .38) 100%
+        );
+    }
+
+    .home-hero-content {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        transform: none;
+        width: calc(100% - 44px);
+        max-width: 520px;
+        margin-inline: auto;
+        padding: 125px 0 72px;
+    }
+
+    .home-hero-content h1 {
+        max-width: 460px;
+        font-size: clamp(31px, 8vw, 42px);
+    }
+
+    .home-hero-content p {
+        max-width: 440px;
+        font-size: 15px;
+    }
+
+    .home-video-section {
+        min-height: 540px;
+        height: auto;
+    }
+
+    .home-video-section > video {
+        object-position: center;
+    }
+
+    .home-video-content {
+        width: calc(100% - 44px);
+        padding: 82px 0 88px;
+    }
+
+    .home-video-content h2 {
+        font-size: clamp(32px, 8vw, 43px);
+    }
+
+    .home-video-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .home-video-number {
+        right: 22px;
+        bottom: 20px;
+        font-size: 11px;
+    }
+
+    .industry-hero {
+        min-height: 620px;
+    }
+
+    .industry-hero-content {
+        padding: 75px 22px;
+    }
+
+    .industry-hero h1 {
+        font-size: clamp(34px, 8vw, 44px);
+    }
+
+    .industry-hero-content > p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .industry-btn,
+    .industry-btn-outline {
+        padding: 12px 17px;
+        font-size: 13px;
+    }
+
+    .section {
+        padding-block: 58px;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .contact-form {
+        padding: 22px !important;
+    }
+
+    .footer-bottom {
+        gap: 12px;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+}
+
+/* Narrow phones */
+@media (max-width: 380px) {
+    .brand {
+        font-size: 13px;
+    }
+
+    .brand img {
+        width: 38px;
+        height: 38px;
+        flex-basis: 38px;
+    }
+
+    .home-hero-section {
+        min-height: 560px;
+    }
+
+    .home-hero-content {
+        width: calc(100% - 36px);
+        padding-top: 110px;
+    }
+
+    .home-hero-content h1 {
+        font-size: 30px;
+    }
+
+    .home-video-content {
+        width: calc(100% - 36px);
+    }
+
+    .industry-hero-content {
+        padding-inline: 18px;
+    }
+}
+
+/* Accessibility: respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}

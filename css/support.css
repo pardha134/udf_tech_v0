@@ -1,0 +1,380 @@
+/* =====================================
+   UDF TECH SERVICES - SUPPORT PAGE
+===================================== */
+
+.support-page {
+    background: #f1f8fa;
+    color: #152c3d;
+}
+
+.support-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+/* HERO */
+
+.support-hero {
+    padding: 110px 0;
+    background:
+        radial-gradient(circle at 85% 20%,
+        rgba(24,166,184,0.2), transparent 35%),
+        linear-gradient(135deg, #061a30, #092b46);
+}
+
+.support-hero .eyebrow,
+.support-heading .eyebrow,
+.support-form-info .eyebrow {
+    color: #40d4df;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.support-hero h1 {
+    color: #fff;
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.15;
+    margin: 20px 0;
+    max-width: 800px;
+}
+
+.support-hero h1 span {
+    color: #13c4dd;
+}
+
+.support-hero p:not(.eyebrow) {
+    max-width: 680px;
+    color: #c5d8e5;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.support-hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 26px;
+    border-radius: 7px;
+    background: #13a9b9;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.support-hero-btn:hover {
+    background: #087db5;
+    transform: translateY(-3px);
+}
+
+/* SECTION HEADINGS */
+
+.support-services {
+    padding: 85px 0;
+    background: #f1f8fa;
+}
+
+.support-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.support-heading h2 {
+    color: #092b46;
+    font-size: clamp(28px, 4vw, 38px);
+    margin: 15px 0;
+}
+
+.support-heading h2 span {
+    color: #087db5;
+}
+
+.support-heading > p:last-child {
+    color: #637786;
+    font-size: 15px;
+}
+
+/* SUPPORT CARDS */
+
+.support-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.support-card {
+    background: #fff;
+    border: 1px solid #dce8ee;
+    border-radius: 12px;
+    padding: 30px 25px;
+    transition: all 0.3s ease;
+}
+
+.support-card:hover {
+    transform: translateY(-5px);
+    border-color: #18a6b8;
+    box-shadow: 0 12px 30px rgba(9,43,70,0.08);
+}
+
+.support-icon {
+    width: 53px;
+    height: 53px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #e5f7fa;
+    color: #087db5;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.support-card h3 {
+    color: #092b46;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.support-card p {
+    color: #637786;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* SUPPORT FORM */
+
+.support-form-section {
+    padding: 85px 0;
+    background: #e8f7f9;
+}
+
+.support-form-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.support-form-info h2 {
+    color: #092b46;
+    font-size: 38px;
+    line-height: 1.25;
+    margin: 18px 0;
+}
+
+.support-form-info h2 span {
+    color: #087db5;
+}
+
+.support-form-info > p:not(.eyebrow) {
+    color: #637786;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.support-contact-detail {
+    display: flex;
+    gap: 17px;
+    align-items: flex-start;
+    padding: 22px 0;
+    border-bottom: 1px solid #cfe2e7;
+}
+
+.support-contact-detail > i {
+    color: #087db5;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.support-contact-detail span {
+    display: block;
+    color: #637786;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.support-contact-detail a,
+.support-contact-detail p {
+    color: #087d91;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* FORM */
+
+.support-form {
+    padding: 35px;
+    background: #fff;
+    border: 1px solid #dce8ee;
+    border-radius: 13px;
+    box-shadow: 0 10px 35px rgba(9,43,70,0.05);
+}
+
+.support-form h3 {
+    color: #092b46;
+    font-size: 22px;
+    margin-bottom: 28px;
+}
+
+.support-form label {
+    display: block;
+    color: #092b46;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.support-form input,
+.support-form select,
+.support-form textarea {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px 16px;
+    border: 1px solid #d1dfe5;
+    border-radius: 7px;
+    background: #fff;
+    color: #152c3d;
+    font: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.support-form input:focus,
+.support-form select:focus,
+.support-form textarea:focus {
+    border-color: #13a9b9;
+}
+
+.support-form textarea {
+    resize: vertical;
+}
+
+.support-submit-btn {
+    padding: 15px 25px;
+    background: linear-gradient(135deg, #087db5, #13a9b9);
+    border: none;
+    border-radius: 7px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.support-submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(8,125,181,0.2);
+}
+
+.support-note {
+    color: #637786;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 18px;
+}
+
+.support-status {
+    color: #087d91;
+    font-size: 13px;
+}
+
+/* FAQ */
+
+.support-faq {
+    padding: 85px 0;
+    background: #f1f8fa;
+}
+
+.faq-list {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-list details {
+    margin-bottom: 15px;
+    padding: 22px 25px;
+    background: #fff;
+    border: 1px solid #dce8ee;
+    border-radius: 9px;
+}
+
+.faq-list summary {
+    color: #092b46;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.faq-list summary::after {
+    content: "+";
+    color: #13a9b9;
+    font-size: 22px;
+}
+
+.faq-list details[open] summary::after {
+    content: "−";
+}
+
+.faq-list details p {
+    color: #637786;
+    font-size: 14px;
+    line-height: 1.8;
+    padding-top: 12px;
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .support-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .support-form-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .support-hero {
+        padding: 70px 0;
+    }
+
+    .support-services,
+    .support-form-section,
+    .support-faq {
+        padding: 55px 0;
+    }
+
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .support-form {
+        padding: 24px 18px;
+    }
+
+    .support-form-info h2 {
+        font-size: 30px;
+    }
+
+    .support-container {
+        padding: 0 18px;
+    }
+
+}

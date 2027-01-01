@@ -1,0 +1,751 @@
+/* =========================================
+   ADVANCED GEOSPATIAL TECHNOLOGIES
+   UDF TECH SERVICES
+========================================= */
+
+
+/* =========================================
+   HERO BANNER
+========================================= */
+
+.geospatial-banner {
+    width: 100%;
+    min-height: 450px;
+
+    background-image: url("../assets/service_img/geospatial_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.geospatial-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(2, 11, 25, 0.72);
+
+    z-index: 1;
+}
+
+.geospatial-container {
+    width: 88%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    position: relative;
+    z-index: 2;
+
+    padding: 80px 0;
+}
+
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.geospatial-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 22px;
+}
+
+.geospatial-breadcrumb a {
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+    letter-spacing: 1px;
+
+    transition: 0.3s ease;
+}
+
+.geospatial-breadcrumb a:hover {
+    color: #159BE5;
+}
+
+.geospatial-breadcrumb span {
+    color: #00D8FF;
+    font-size: 18px;
+}
+
+.geospatial-breadcrumb .current-page {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   HERO HEADING
+========================================= */
+
+.geospatial-container h1 {
+    color: #ffffff;
+
+    font-size: 46px;
+    font-weight: 700;
+
+    margin: 0 0 15px;
+
+    line-height: 1.3;
+}
+
+.geospatial-container > p {
+    color: #d8e9f7;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   MAIN GEOSPATIAL SECTION
+========================================= */
+
+.geospatial-section {
+    width: 100%;
+
+    background: #06162d;
+
+    padding: 75px 5%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 55px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   GEOSPATIAL SERVICE CARDS
+========================================= */
+
+.geospatial-card {
+    width: 100%;
+    min-height: 450px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 55px;
+
+    padding: 38px;
+
+    background: linear-gradient(
+        135deg,
+        #0b2748,
+        #020b19
+    );
+
+    border: 1px solid rgba(0, 216, 255, 0.15);
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+
+    box-sizing: border-box;
+
+    transition: all 0.4s ease;
+}
+
+.geospatial-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #00D8FF;
+
+    box-shadow: 0 15px 35px rgba(0, 216, 255, 0.1);
+}
+
+
+/* ALTERNATING CARD */
+
+.reverse-geospatial-card {
+    flex-direction: row-reverse;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.geospatial-content {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* SECTION LABEL */
+
+.geospatial-label {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+.geospatial-label span {
+    width: 48px;
+    height: 2px;
+
+    background: #00D8FF;
+
+    display: block;
+}
+
+.geospatial-label h3 {
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    margin: 0;
+}
+
+
+/* HEADINGS */
+
+.geospatial-content h2 {
+    color: #00D8FF;
+
+    font-size: 36px;
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    margin: 0 0 22px;
+
+    transition: color 0.3s ease;
+}
+
+.geospatial-card:hover .geospatial-content h2 {
+    color: #ffffff;
+}
+
+
+/* PARAGRAPHS */
+
+.geospatial-content p {
+    color: #ffffff;
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================================
+   GEOSPATIAL SERVICE LIST
+========================================= */
+
+.geospatial-list {
+    list-style: none;
+
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.geospatial-list li {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    margin-bottom: 14px;
+
+    transition: 0.3s ease;
+}
+
+.geospatial-list li:hover {
+    color: #00D8FF;
+
+    transform: translateX(7px);
+}
+
+.geospatial-list li span {
+    color: #00D8FF;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   GEOSPATIAL BUTTON
+========================================= */
+
+.geospatial-btn {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+
+    background: #00D8FF;
+    color: #020b19;
+
+    padding: 14px 25px;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-top: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.geospatial-btn span {
+    font-size: 20px;
+
+    transition: transform 0.3s ease;
+}
+
+.geospatial-btn:hover {
+    background: #ffffff;
+
+    color: #06162d;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 25px rgba(0, 216, 255, 0.2);
+}
+
+.geospatial-btn:hover span {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   GEOSPATIAL IMAGES
+========================================= */
+
+.geospatial-image {
+    flex: 0 0 42%;
+    max-width: 42%;
+
+    min-width: 0;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+}
+
+.geospatial-image img {
+    width: 100%;
+    height: 360px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 15px;
+
+    transition: transform 0.6s ease;
+}
+
+.geospatial-card:hover .geospatial-image img {
+    transform: scale(1.06);
+}
+
+
+/* IMAGE OVERLAY */
+
+.geospatial-image-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        transparent 40%,
+        rgba(2, 11, 25, 0.65)
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   WHY CHOOSE UDF SECTION
+========================================= */
+
+.geospatial-why {
+    width: 100%;
+
+    padding: 85px 6%;
+
+    background: #020b19;
+
+    box-sizing: border-box;
+}
+
+.geospatial-why-heading {
+    max-width: 850px;
+
+    margin: 0 auto 55px;
+
+    text-align: center;
+}
+
+.geospatial-why-heading > span {
+    color: #00D8FF;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.geospatial-why-heading h2 {
+    color: #ffffff;
+
+    font-size: 36px;
+
+    line-height: 1.4;
+
+    margin: 18px 0;
+}
+
+.geospatial-why-heading p {
+    color: #b7c8dc;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   FEATURES GRID
+========================================= */
+
+.geospatial-features {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+    max-width: 1500px;
+
+    margin: auto;
+}
+
+
+/* FEATURE CARD */
+
+.geospatial-feature {
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #0b2748,
+        #06162d
+    );
+
+    border: 1px solid rgba(0, 216, 255, 0.15);
+
+    border-radius: 14px;
+
+    transition: all 0.3s ease;
+}
+
+.geospatial-feature:hover {
+    transform: translateY(-8px);
+
+    border-color: #00D8FF;
+
+    box-shadow: 0 12px 30px rgba(0, 216, 255, 0.1);
+}
+
+
+/* FEATURE ICON */
+
+.geospatial-feature-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 22px;
+
+    border-radius: 50%;
+
+    background: rgba(0, 216, 255, 0.12);
+
+    border: 1px solid rgba(0, 216, 255, 0.4);
+
+    color: #00D8FF;
+
+    font-size: 25px;
+
+    transition: 0.3s ease;
+}
+
+.geospatial-feature:hover .geospatial-feature-icon {
+    background: #00D8FF;
+
+    color: #020b19;
+}
+
+.geospatial-feature h3 {
+    color: #ffffff;
+
+    font-size: 19px;
+
+    margin-bottom: 15px;
+}
+
+.geospatial-feature p {
+    color: #b7c8dc;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   FINAL CALL TO ACTION
+========================================= */
+
+.geospatial-cta {
+    width: 100%;
+
+    padding: 90px 6%;
+
+    background:
+        linear-gradient(
+            rgba(2, 11, 25, 0.88),
+            rgba(2, 11, 25, 0.92)
+        ),
+        url("../assets/service_img/geospatial_bg.png");
+
+    background-size: cover;
+    background-position: center;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+.geospatial-cta-content {
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.geospatial-cta-content > span {
+    color: #00D8FF;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.geospatial-cta h2 {
+    color: #ffffff;
+
+    font-size: 38px;
+
+    line-height: 1.4;
+
+    margin: 20px 0;
+}
+
+.geospatial-cta p {
+    color: #d0dce9;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .geospatial-card {
+        gap: 30px;
+
+        padding: 28px;
+    }
+
+    .geospatial-content h2 {
+        font-size: 30px;
+    }
+
+    .geospatial-image img {
+        height: 320px;
+    }
+
+    .geospatial-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .geospatial-banner {
+        min-height: 300px;
+    }
+
+    .geospatial-container {
+        width: 90%;
+
+        padding: 60px 0;
+    }
+
+    .geospatial-container h1 {
+        font-size: 30px;
+    }
+
+    .geospatial-container > p {
+        font-size: 15px;
+    }
+
+    .geospatial-breadcrumb {
+        gap: 8px;
+    }
+
+
+    .geospatial-section {
+        padding: 35px 15px;
+
+        gap: 30px;
+    }
+
+    .geospatial-card,
+    .reverse-geospatial-card {
+        flex-direction: column;
+
+        padding: 22px;
+
+        gap: 25px;
+    }
+
+    .geospatial-content,
+    .geospatial-image {
+        width: 100%;
+
+        max-width: 100%;
+
+        flex: auto;
+    }
+
+    .geospatial-content h2 {
+        font-size: 26px;
+    }
+
+    .geospatial-content p {
+        font-size: 15px;
+    }
+
+    .geospatial-image img {
+        height: 250px;
+    }
+
+
+    .geospatial-why {
+        padding: 55px 18px;
+    }
+
+    .geospatial-why-heading h2 {
+        font-size: 27px;
+    }
+
+    .geospatial-features {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+
+    .geospatial-cta {
+        padding: 65px 20px;
+    }
+
+    .geospatial-cta h2 {
+        font-size: 28px;
+    }
+
+    .geospatial-cta p {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .geospatial-container h1 {
+        font-size: 26px;
+    }
+
+    .geospatial-content h2 {
+        font-size: 23px;
+    }
+
+    .geospatial-label h3 {
+        font-size: 14px;
+    }
+
+    .geospatial-list li {
+        font-size: 14px;
+    }
+
+}

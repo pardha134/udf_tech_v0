@@ -1,0 +1,752 @@
+/* =========================================
+   CONSULTANCY HERO BANNER
+========================================= */
+
+.consultancy-banner {
+    width: 100%;
+    min-height: 450px;
+
+    background-image: url("../assets/service_img/consultancy_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.consultancy-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(2, 11, 25, 0.72);
+
+    z-index: 1;
+}
+
+.consultancy-container {
+    width: 88%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    position: relative;
+    z-index: 2;
+
+    padding: 80px 0;
+}
+
+
+/* BREADCRUMB */
+
+.consultancy-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.consultancy-breadcrumb a {
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+    letter-spacing: 1px;
+
+    transition: 0.3s ease;
+}
+
+.consultancy-breadcrumb a:hover {
+    color: #159BE5;
+}
+
+.consultancy-breadcrumb span {
+    color: #00D8FF;
+    font-size: 18px;
+}
+
+.consultancy-breadcrumb .current-page {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+/* HERO HEADING */
+
+.consultancy-container h1 {
+    color: #ffffff;
+
+    font-size: 46px;
+    font-weight: 700;
+
+    margin: 0 0 15px;
+
+    line-height: 1.3;
+}
+
+.consultancy-container > p {
+    color: #d8e9f7;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   MAIN CONSULTANCY SECTION
+========================================= */
+
+.consultancy-section {
+    width: 100%;
+
+    background: #06162d;
+
+    padding: 75px 5%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 55px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   CONSULTANCY CARDS
+========================================= */
+
+.consultancy-card {
+    width: 100%;
+    min-height: 450px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 55px;
+
+    padding: 38px;
+
+    background: linear-gradient(
+        135deg,
+        #0b2748,
+        #020b19
+    );
+
+    border: 1px solid rgba(0, 216, 255, 0.15);
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+
+    box-sizing: border-box;
+
+    transition: all 0.4s ease;
+}
+
+.consultancy-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #00D8FF;
+
+    box-shadow: 0 15px 35px rgba(0, 216, 255, 0.1);
+}
+
+
+/* REVERSE CARDS */
+
+.reverse-consultancy-card {
+    flex-direction: row-reverse;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.consultancy-content {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* LABEL */
+
+.consultancy-label {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+.consultancy-label span {
+    width: 48px;
+    height: 2px;
+
+    background: #00D8FF;
+
+    display: block;
+}
+
+.consultancy-label h3 {
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    margin: 0;
+}
+
+
+/* HEADINGS */
+
+.consultancy-content h2 {
+    color: #00D8FF;
+
+    font-size: 36px;
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    margin: 0 0 22px;
+
+    transition: color 0.3s ease;
+}
+
+.consultancy-card:hover .consultancy-content h2 {
+    color: #ffffff;
+}
+
+
+/* PARAGRAPHS */
+
+.consultancy-content p {
+    color: #ffffff;
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================================
+   CONSULTANCY LIST
+========================================= */
+
+.consultancy-list {
+    list-style: none;
+
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.consultancy-list li {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    margin-bottom: 14px;
+
+    transition: 0.3s ease;
+}
+
+.consultancy-list li:hover {
+    color: #00D8FF;
+    transform: translateX(7px);
+}
+
+.consultancy-list li span {
+    color: #00D8FF;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   CONSULTANCY BUTTON
+========================================= */
+
+.consultancy-btn {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+
+    background: #00D8FF;
+    color: #020b19;
+
+    padding: 14px 25px;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-top: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.consultancy-btn span {
+    font-size: 20px;
+
+    transition: transform 0.3s ease;
+}
+
+.consultancy-btn:hover {
+    background: #ffffff;
+
+    color: #06162d;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 25px rgba(0, 216, 255, 0.2);
+}
+
+.consultancy-btn:hover span {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   CONSULTANCY IMAGES
+========================================= */
+
+.consultancy-image {
+    flex: 0 0 42%;
+    max-width: 42%;
+
+    min-width: 0;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+}
+
+.consultancy-image img {
+    width: 100%;
+    height: 360px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 15px;
+
+    transition: transform 0.6s ease;
+}
+
+.consultancy-card:hover .consultancy-image img {
+    transform: scale(1.06);
+}
+
+
+/* IMAGE OVERLAY */
+
+.consultancy-image-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        transparent 40%,
+        rgba(2, 11, 25, 0.65)
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   WHY CHOOSE UDF SECTION
+========================================= */
+
+.consultancy-why {
+    width: 100%;
+
+    padding: 85px 6%;
+
+    background: #020b19;
+
+    box-sizing: border-box;
+}
+
+.consultancy-why-heading {
+    max-width: 800px;
+
+    margin: 0 auto 55px;
+
+    text-align: center;
+}
+
+.consultancy-why-heading > span {
+    color: #00D8FF;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.consultancy-why-heading h2 {
+    color: #ffffff;
+
+    font-size: 36px;
+
+    line-height: 1.4;
+
+    margin: 18px 0;
+}
+
+.consultancy-why-heading p {
+    color: #b7c8dc;
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* FEATURES GRID */
+
+.consultancy-features {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+    max-width: 1500px;
+
+    margin: auto;
+}
+
+
+/* FEATURE CARD */
+
+.consultancy-feature {
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #0b2748,
+        #06162d
+    );
+
+    border: 1px solid rgba(0, 216, 255, 0.15);
+
+    border-radius: 14px;
+
+    transition: all 0.3s ease;
+}
+
+.consultancy-feature:hover {
+    transform: translateY(-8px);
+
+    border-color: #00D8FF;
+
+    box-shadow: 0 12px 30px rgba(0, 216, 255, 0.1);
+}
+
+
+/* FEATURE ICON */
+
+.feature-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 22px;
+
+    border-radius: 50%;
+
+    background: rgba(0, 216, 255, 0.12);
+
+    border: 1px solid rgba(0, 216, 255, 0.4);
+
+    color: #00D8FF;
+
+    font-size: 25px;
+
+    transition: 0.3s ease;
+}
+
+.consultancy-feature:hover .feature-icon {
+    background: #00D8FF;
+    color: #020b19;
+}
+
+.consultancy-feature h3 {
+    color: #ffffff;
+
+    font-size: 19px;
+
+    margin-bottom: 15px;
+}
+
+.consultancy-feature p {
+    color: #b7c8dc;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   FINAL CTA SECTION
+========================================= */
+
+.consultancy-cta {
+    width: 100%;
+
+    padding: 90px 6%;
+
+    background:
+        linear-gradient(
+            rgba(2, 11, 25, 0.88),
+            rgba(2, 11, 25, 0.92)
+        ),
+        url("../assets/service_img/consultancy_bg.png");
+
+    background-size: cover;
+    background-position: center;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+.consultancy-cta-content {
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.consultancy-cta-content > span {
+    color: #00D8FF;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.consultancy-cta h2 {
+    color: #ffffff;
+
+    font-size: 38px;
+
+    line-height: 1.4;
+
+    margin: 20px 0;
+}
+
+.consultancy-cta p {
+    color: #d0dce9;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .consultancy-card {
+        gap: 30px;
+        padding: 28px;
+    }
+
+    .consultancy-content h2 {
+        font-size: 30px;
+    }
+
+    .consultancy-image img {
+        height: 320px;
+    }
+
+    .consultancy-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .consultancy-banner {
+        min-height: 300px;
+    }
+
+    .consultancy-container {
+        width: 90%;
+        padding: 60px 0;
+    }
+
+    .consultancy-container h1 {
+        font-size: 30px;
+    }
+
+    .consultancy-container > p {
+        font-size: 15px;
+    }
+
+    .consultancy-breadcrumb {
+        gap: 8px;
+    }
+
+
+    .consultancy-section {
+        padding: 35px 15px;
+        gap: 30px;
+    }
+
+    .consultancy-card,
+    .reverse-consultancy-card {
+        flex-direction: column;
+        padding: 22px;
+        gap: 25px;
+    }
+
+    .consultancy-content,
+    .consultancy-image {
+        width: 100%;
+        max-width: 100%;
+        flex: auto;
+    }
+
+    .consultancy-content h2 {
+        font-size: 26px;
+    }
+
+    .consultancy-content p {
+        font-size: 15px;
+    }
+
+    .consultancy-image img {
+        height: 250px;
+    }
+
+
+    .consultancy-why {
+        padding: 55px 18px;
+    }
+
+    .consultancy-why-heading h2 {
+        font-size: 27px;
+    }
+
+    .consultancy-features {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+
+    .consultancy-cta {
+        padding: 65px 20px;
+    }
+
+    .consultancy-cta h2 {
+        font-size: 28px;
+    }
+
+    .consultancy-cta p {
+        font-size: 15px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+    .consultancy-container h1 {
+        font-size: 26px;
+    }
+
+    .consultancy-content h2 {
+        font-size: 23px;
+    }
+
+    .consultancy-label h3 {
+        font-size: 14px;
+    }
+
+    .consultancy-list li {
+        font-size: 14px;
+    }
+
+} 
+
+
+.consultancy-image {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.consultancy-image video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.consultancy-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(2, 11, 25, 0.25),
+        transparent
+    );
+    pointer-events: none;
+}

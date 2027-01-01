@@ -1,0 +1,770 @@
+/* DEVELOPMENT BANNER */
+
+.development-banner {
+    width: 100%;
+    min-height: 450px;
+
+    background-image: url("../assets/service_img/development_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+/* DARK OVERLAY */
+
+.development-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(2, 11, 25, 0.65);
+
+    z-index: 1;
+}
+
+/* CONTENT CONTAINER */
+
+.development-container {
+    width: 88%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    position: relative;
+    z-index: 2;
+
+    padding: 80px 0;
+}
+
+/* BREADCRUMB */
+
+.development-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 22px;
+}
+
+.development-breadcrumb a {
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+    letter-spacing: 1px;
+
+    transition: 0.3s ease;
+}
+
+.development-breadcrumb a:hover {
+    color: #159BE5;
+}
+
+.breadcrumb-arrow {
+    color: #159BE5;
+    font-size: 20px;
+}
+
+.current-page {
+    color: #00D8FF;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+/* HEADING */
+
+.development-container h1 {
+    color: #ffffff;
+
+    font-size: 44px;
+    font-weight: 700;
+
+    margin: 0;
+
+    line-height: 1.3;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .development-banner {
+        min-height: 280px;
+    }
+
+    .development-container {
+        width: 90%;
+        padding: 60px 0;
+    }
+
+    .development-container h1 {
+        font-size: 32px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .development-container h1 {
+        font-size: 26px;
+    }
+
+    .development-breadcrumb {
+        gap: 8px;
+    }
+
+} 
+
+
+/* =====================================
+   DEVELOPMENT SERVICES MAIN SECTION
+===================================== */
+
+.development-cards-section {
+    width: 100%;
+    background: #06162d;
+
+    padding: 75px 5%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 55px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   INDIVIDUAL DEVELOPMENT CARD
+===================================== */
+
+.development-card {
+    width: 100%;
+    min-height: 450px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 55px;
+
+    background: linear-gradient(
+        135deg,
+        #0b2748,
+        #020b19
+    );
+
+    padding: 38px;
+
+    border: 1px solid rgba(0, 216, 255, 0.12);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+
+    box-sizing: border-box;
+
+    transition: all 0.4s ease;
+}
+
+.development-card:hover {
+    border-color: rgba(0, 216, 255, 0.55);
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 40px rgba(0, 216, 255, 0.09);
+}
+
+
+/* REVERSE CARD */
+
+.reverse-development-card {
+    flex-direction: row-reverse;
+}
+
+
+/* =====================================
+   LEFT CONTENT
+===================================== */
+
+.development-content {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* SECTION LABEL */
+
+.development-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+.development-label span {
+    width: 48px;
+    height: 2px;
+
+    background: #00D8FF;
+
+    display: block;
+}
+
+.development-label h3 {
+    color: #ffffff;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    margin: 0;
+}
+
+
+/* HEADINGS */
+
+.development-content h1 {
+    color: #00D8FF;
+
+    font-size: 37px;
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    margin: 0 0 22px;
+
+    transition: color 0.3s ease;
+}
+
+.development-card:hover .development-content h1 {
+    color: #ffffff;
+}
+
+
+/* PARAGRAPHS */
+
+.development-content p {
+    color: #ffffff;
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+
+/* =====================================
+   DEVELOPMENT BUTTON
+===================================== */
+
+.development-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #00D8FF;
+    color: #020b19;
+
+    padding: 14px 25px;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-top: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.development-btn span {
+    font-size: 20px;
+
+    transition: transform 0.3s ease;
+}
+
+.development-btn:hover {
+    background: #ffffff;
+
+    color: #06162d;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 25px rgba(0, 216, 255, 0.2);
+}
+
+.development-btn:hover span {
+    transform: translateX(5px);
+}
+
+
+/* =====================================
+   DEVELOPMENT LIST
+===================================== */
+
+.development-list {
+    list-style: none;
+
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.development-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    margin-bottom: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+.development-list li:hover {
+    transform: translateX(7px);
+    color: #00D8FF;
+}
+
+.development-list li span {
+    color: #00D8FF;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   RIGHT IMAGE
+===================================== */
+
+.development-image {
+    flex: 0 0 42%;  /* Decreases image container width */
+    max-width: 42%;
+    min-width: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.development-image img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+    transition: transform 0.6s ease;
+}
+.development-card:hover .development-image img {
+    transform: scale(1.06);
+}
+
+
+/* IMAGE OVERLAY */
+
+.development-image-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        transparent 40%,
+        rgba(2, 11, 25, 0.65)
+    );
+
+    pointer-events: none;
+}
+
+
+/* IMAGE INFORMATION BOX */
+
+.development-image-box {
+    position: absolute;
+
+    bottom: 20px;
+    left: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    background: rgba(2, 11, 25, 0.9);
+
+    border: 1px solid rgba(0, 216, 255, 0.5);
+
+    color: #ffffff;
+
+    padding: 16px 22px;
+
+    border-radius: 10px;
+
+    backdrop-filter: blur(8px);
+}
+
+.development-image-box h2 {
+    color: #00D8FF;
+
+    font-size: 35px;
+
+    margin: 0;
+}
+
+.development-image-box div {
+    display: flex;
+    flex-direction: column;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    line-height: 1.5;
+}
+
+
+
+/* =====================================
+   MAIN SECTION
+===================================== */
+
+.development-cards-section {
+    width: 100%;
+    background: #06162d;
+    padding: 75px 5%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 55px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   DEVELOPMENT CARDS
+===================================== */
+
+.development-card {
+    width: 100%;
+    min-height: 450px;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 55px;
+
+    padding: 38px;
+
+    background: linear-gradient(
+        135deg,
+        #0b2748,
+        #020b19
+    );
+
+    border: 1px solid rgba(0, 216, 255, 0.15);
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+
+    box-sizing: border-box;
+
+    transition: all 0.4s ease;
+}
+
+.development-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #00D8FF;
+
+    box-shadow: 0 15px 35px rgba(0, 216, 255, 0.1);
+}
+
+
+/* CARD 1 AND CARD 3 */
+
+.development-card:nth-child(1),
+.development-card:nth-child(3) {
+    flex-direction: row;
+}
+
+
+/* CARD 2 - IMAGE LEFT, CONTENT RIGHT */
+
+.development-card:nth-child(2) {
+    flex-direction: row;
+}
+
+
+/* =====================================
+   CONTENT
+===================================== */
+
+.development-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.development-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.development-label span {
+    width: 48px;
+    height: 2px;
+    background: #00D8FF;
+}
+
+.development-label h3 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.development-content h1 {
+    color: #00D8FF;
+    font-size: 37px;
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 0 0 22px;
+}
+
+.development-content p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+
+/* =====================================
+   DEVELOPMENT BUTTON
+===================================== */
+
+.development-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #00D8FF;
+    color: #020b19;
+
+    padding: 14px 25px;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-top: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.development-btn:hover {
+    background: #ffffff;
+    transform: translateY(-4px);
+}
+
+.development-btn span {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.development-btn:hover span {
+    transform: translateX(5px);
+}
+
+
+/* =====================================
+   DEVELOPMENT LIST
+===================================== */
+
+.development-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.development-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #ffffff;
+    font-size: 16px;
+
+    margin-bottom: 15px;
+
+    transition: 0.3s ease;
+}
+
+.development-list li:hover {
+    color: #00D8FF;
+    transform: translateX(7px);
+}
+
+.development-list li span {
+    color: #00D8FF;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   IMAGE
+===================================== */
+
+.development-image {
+    flex: 1;
+    min-width: 0;
+
+    position: relative;
+    overflow: hidden;
+
+    border-radius: 15px;
+}
+
+.development-image img {
+    width: 100%;
+    height: 360px;
+
+    object-fit: cover;
+    display: block;
+
+    border-radius: 15px;
+
+    transition: transform 0.6s ease;
+}
+
+.development-card:hover .development-image img {
+    transform: scale(1.06);
+}
+
+
+/* IMAGE NUMBER BOX */
+
+.development-image-box {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    background: rgba(2, 11, 25, 0.92);
+
+    border: 1px solid #00D8FF;
+
+    color: #ffffff;
+
+    padding: 16px 22px;
+
+    border-radius: 10px;
+}
+
+.development-image-box h2 {
+    color: #00D8FF;
+    font-size: 35px;
+    margin: 0;
+}
+
+.development-image-box div {
+    display: flex;
+    flex-direction: column;
+
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .development-card {
+        gap: 30px;
+        padding: 28px;
+    }
+
+    .development-content h1 {
+        font-size: 30px;
+    }
+
+    .development-image img {
+        height: 320px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .development-cards-section {
+        padding: 35px 15px;
+        gap: 30px;
+    }
+
+    .development-card,
+    .development-card:nth-child(1),
+    .development-card:nth-child(2),
+    .development-card:nth-child(3) {
+        flex-direction: column;
+        padding: 22px;
+        gap: 25px;
+    }
+
+    .development-content,
+    .development-image {
+        width: 100%;
+        flex: auto;
+    }
+
+    .development-content h1 {
+        font-size: 27px;
+    }
+
+    .development-content p {
+        font-size: 15px;
+    }
+
+    .development-image img {
+        height: 250px;
+    }
+
+}

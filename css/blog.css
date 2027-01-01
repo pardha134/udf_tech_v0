@@ -1,0 +1,433 @@
+
+/* =====================================
+   BLOG HERO SECTION
+===================================== */
+
+.blog-hero {
+    width: 100%;
+    min-height: 350px;
+
+    background: linear-gradient(
+        120deg,
+        #020b19,
+        #06162d,
+        #0b2748
+    );
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 6%;
+    box-sizing: border-box;
+}
+
+.blog-hero-content {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.blog-breadcrumb {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    background: #0b2748;
+    border-left: 4px solid #00D8FF;
+
+    padding: 13px 22px;
+    border-radius: 5px;
+
+    margin-bottom: 25px;
+}
+
+.blog-breadcrumb a,
+.blog-breadcrumb span {
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.blog-label {
+    display: block;
+
+    color: #00D8FF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.blog-hero h1 {
+    color: #ffffff;
+    font-size: clamp(35px, 5vw, 55px);
+
+    margin: 0 0 15px;
+}
+
+.blog-hero p {
+    color: #d5dce5;
+    font-size: 16px;
+    line-height: 1.8;
+
+    max-width: 750px;
+}
+
+
+/* =====================================
+   MAIN BLOG SECTION
+===================================== */
+
+.blog-section {
+    width: 100%;
+
+    background: #06162d;
+
+    padding: 75px 6% 85px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   BLOG HEADING
+===================================== */
+
+.blog-heading {
+    text-align: center;
+
+    max-width: 750px;
+
+    margin: 0 auto 50px;
+}
+
+.blog-heading span {
+    color: #00D8FF;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.blog-heading h2 {
+    color: #ffffff;
+
+    font-size: clamp(28px, 4vw, 40px);
+
+    margin: 15px 0;
+}
+
+.blog-heading p {
+    color: #cbd5e1;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   BLOG GRID
+===================================== */
+
+.blog-container {
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+}
+
+
+/* =====================================
+   BLOG CARD
+===================================== */
+
+.blog-card {
+    width: 100%;
+
+    background: linear-gradient(
+        145deg,
+        #0b2748,
+        #020b19
+    );
+
+    border: 1px solid rgba(0, 216, 255, 0.16);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #00D8FF;
+
+    box-shadow: 0 12px 30px rgba(0, 216, 255, 0.12);
+}
+
+
+/* =====================================
+   BLOG IMAGE
+===================================== */
+
+.blog-image {
+    width: 100%;
+    height: 210px;
+
+    overflow: hidden;
+}
+
+.blog-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.blog-card:hover .blog-image img {
+    transform: scale(1.06);
+}
+
+
+/* =====================================
+   BLOG CONTENT
+===================================== */
+
+.blog-content {
+    padding: 23px 22px 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+}
+
+.blog-category {
+    color: #00D8FF;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1.3px;
+
+    margin-bottom: 12px;
+}
+
+.blog-content h3 {
+    color: #ffffff;
+
+    font-size: 20px;
+    line-height: 1.4;
+
+    margin: 0 0 12px;
+}
+
+.blog-content p {
+    color: #cbd5e1;
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin: 0 0 20px;
+}
+
+
+/* =====================================
+   READ MORE LINK
+===================================== */
+
+.blog-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #00D8FF;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    margin-top: auto;
+
+    transition: gap 0.3s ease;
+}
+
+.blog-link:hover {
+    gap: 14px;
+}
+
+
+/* =====================================
+   BLOG CTA SECTION
+===================================== */
+
+.blog-cta {
+    width: 100%;
+
+    background: linear-gradient(
+        120deg,
+        #0b2748,
+        #020b19
+    );
+
+    padding: 65px 6%;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+.blog-cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.blog-cta h2 {
+    color: #ffffff;
+
+    font-size: clamp(25px, 4vw, 35px);
+
+    margin-bottom: 15px;
+}
+
+.blog-cta p {
+    color: #cbd5e1;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.blog-cta-btn {
+    display: inline-block;
+
+    background: #00D8FF;
+    color: #020b19;
+
+    padding: 13px 28px;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.blog-cta-btn:hover {
+    background: #ffffff;
+
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 950px) {
+
+    .blog-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 25px;
+    }
+
+    .blog-section {
+        padding: 60px 4%;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .blog-hero {
+        min-height: 280px;
+        padding: 40px 20px;
+    }
+
+    .blog-hero h1 {
+        font-size: 32px;
+    }
+
+    .blog-hero p {
+        font-size: 14px;
+    }
+
+    .blog-section {
+        padding: 45px 18px 60px;
+    }
+
+    .blog-heading {
+        margin-bottom: 35px;
+    }
+
+    .blog-container {
+        grid-template-columns: 1fr;
+
+        max-width: 400px;
+
+        gap: 25px;
+    }
+
+    .blog-image {
+        height: 200px;
+    }
+
+    .blog-content {
+        padding: 20px;
+    }
+
+    .blog-content h3 {
+        font-size: 19px;
+    }
+
+    .blog-cta {
+        padding: 50px 20px;
+    }
+
+}
+
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .blog-card,
+    .blog-image img,
+    .blog-link,
+    .blog-cta-btn {
+        transition: none;
+    }
+
+}
